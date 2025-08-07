@@ -1,0 +1,164 @@
+body{
+    background-color: rgb(255, 212, 112);
+}
+#pract1{
+    height: 10rem;
+    width: 10rem;
+    background-color: rgb(255, 212, 112);
+    border-radius: 50%;
+    position: absolute;
+    top: 15em;
+    left: 15rem;
+}
+#pract1::after, #pract1::before{
+    content: '';
+    position: absolute;
+    display: inline-block;
+    
+}
+#pract1::after{
+    height: 18rem;
+    width: 18rem;
+    top: -4rem;
+    left: -4rem;
+    background-color: rgb(34, 28, 61);
+    border-radius: 50%;
+    z-index: -1;
+}
+#pract1::before{
+    height: 26rem;
+    width: 26rem;
+    top: -8rem;
+    left: -8rem;
+    background-color: rgb(202, 99, 9);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+#pract2{
+    height: 10rem;
+    width: 10rem;
+    background-color: rgb(255, 212, 112);
+    border-radius: 50%;
+    position: absolute;
+    top: 15em;
+    left: 26rem;
+   
+}
+#pract2::after, #pract2::before{
+    content: '';
+    position: absolute;
+    display: inline-block;
+    z-index: -2;
+    
+}
+#pract2::after{
+    height: 18rem;
+    width: 18rem;
+    top: -4rem;
+    left: -4rem;
+    background-color: rgb(34, 28, 61);
+    border-radius: 50%;
+    z-index: -1;
+    
+}
+#pract2::before{
+    height: 26rem;
+    width: 26rem;
+    top: -8rem;
+    left: -8rem;
+    background-color: rgb(202, 99, 9);
+    border-radius: 50%;
+    
+}
+#pract3{
+    height: 10rem;
+    width: 10rem;
+    background-color: rgb(255, 212, 112);
+    border-radius: 50%;
+    position: absolute;
+    top: 15em;
+    left: 37rem;
+}
+#pract3::after, #pract3::before{
+    content: '';
+    position: absolute;
+    display: inline-block;
+    
+}
+#pract3::after{
+    height: 18rem;
+    width: 18rem;
+    top: -4rem;
+    left: -4rem;
+    background-color: rgb(34, 28, 61);
+    border-radius: 50%;
+    z-index: -1;
+}
+#pract3::before{
+    height: 26rem;
+    width: 26rem;
+    top: -8rem;
+    left: -8rem;
+    background-color: rgb(202, 99, 9);
+    border-radius: 50%;
+    z-index: -5;
+}
+ #pract4{ 
+    height: 3rem;
+    width: 3rem;
+    background-color: rgb(216, 101, 6);
+    border-radius: 50%;
+    position: absolute;
+    top: 18.5rem;
+    left: 29.5rem;
+}
+#pract4::after, #pract4::before{
+    height: 3rem;
+    width: 3rem;
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    display: inline-block;
+    background-color: rgb(216, 101, 6);
+}
+#pract4::after{
+    left: -11rem;
+}
+#pract4::before{
+    left: 11rem;
+}
+#pract5{
+    height: 30rem;
+    width: 2rem;
+    background-color: rgb(255, 212, 112);
+    position: absolute;
+    top: 6rem;
+    left: 24.5rem;
+}
+#pract5::after{
+    content: '';
+    height: 30rem;
+    width: 2rem;
+    display: inline-block;
+    background-color: rgb(255, 212, 112);
+    position: absolute;
+    left: 11rem;
+}
+#pract6{
+    height: 30rem;
+    width: 10rem;
+    background-color: rgb(255, 212, 112);
+    position: absolute;
+    top: 6rem;
+    left: 5.5rem;
+}
+#pract6::after{
+    content: '';
+    display: inline-block;
+    height: 30rem;
+    width: 10rem;
+    background-color: rgb(255, 212, 112);
+    position: absolute;
+    left: 41rem;
+}
